@@ -1,0 +1,4289 @@
+[
+  {
+    "id": 1,
+    "prompt": "The green plant was on top of the white nightstand.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "plant",
+          "attributes": {
+            "color": [
+              "green"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "nightstand",
+          "attributes": {
+            "color": [
+              "white"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "prompt": "The white towel was on the side of the blue bathtub.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "towel",
+          "attributes": {
+            "color": [
+              "white"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "bathtub",
+          "attributes": {
+            "color": [
+              "blue"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "beside",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "prompt": "The black mug was on top of the white coaster.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "mug",
+          "attributes": {
+            "color": [
+              "black"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "coaster",
+          "attributes": {
+            "color": [
+              "white"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "prompt": "The square tissue box is on top of the circular tray.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "tissue box",
+          "attributes": {
+            "shape": [
+              "square"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "tray",
+          "attributes": {
+            "shape": [
+              "circular"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "prompt": "The striped rug was on the left of the black armchair.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "rug",
+          "attributes": {
+            "texture": [
+              "striped"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "armchair",
+          "attributes": {
+            "color": [
+              "black"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "left of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "prompt": "The black keyboard was on top of the white desk.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "keyboard",
+          "attributes": {
+            "color": [
+              "black"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "desk",
+          "attributes": {
+            "color": [
+              "white"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "prompt": "The fluffy pillow was on top of the soft bed.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "pillow",
+          "attributes": {
+            "texture": [
+              "fluffy"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "bed",
+          "attributes": {
+            "texture": [
+              "soft"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "prompt": "The green plant was next to the brown bookshelf.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "plant",
+          "attributes": {
+            "color": [
+              "green"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "bookshelf",
+          "attributes": {
+            "color": [
+              "brown"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "prompt": "The green chair is on the right of the wooden table.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "chair",
+          "attributes": {
+            "color": [
+              "green"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "table",
+          "attributes": {
+            "material": [
+              "wooden"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "right of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "prompt": "The silver watch was on top of the white dresser.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "watch",
+          "attributes": {
+            "color": [
+              "silver"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "dresser",
+          "attributes": {
+            "color": [
+              "white"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "prompt": "The brown shoes were on top of the blue rug.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "shoes",
+          "attributes": {
+            "color": [
+              "brown"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "rug",
+          "attributes": {
+            "color": [
+              "blue"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "prompt": "The square coaster was next to the circular glass of water.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "coaster",
+          "attributes": {
+            "shape": [
+              "square"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "glass of water",
+          "attributes": {
+            "shape": [
+              "circular"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "prompt": "The rectangular tray was on the right of the yellow candle.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "tray",
+          "attributes": {
+            "shape": [
+              "rectangular"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "candle",
+          "attributes": {
+            "color": [
+              "yellow"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "right of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "prompt": "The red hat was on top of the white coat.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "hat",
+          "attributes": {
+            "color": [
+              "red"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "coat",
+          "attributes": {
+            "color": [
+              "white"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "prompt": "The red apple is on the left of the yellow banana.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "apple",
+          "attributes": {
+            "color": [
+              "red"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "banana",
+          "attributes": {
+            "color": [
+              "yellow"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "left of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 16,
+    "prompt": "The wooden spoon was next to the white bowl.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "spoon",
+          "attributes": {
+            "material": [
+              "wooden"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "bowl",
+          "attributes": {
+            "color": [
+              "white"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "prompt": "The red apple was next to the green banana.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "apple",
+          "attributes": {
+            "color": [
+              "red"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "banana",
+          "attributes": {
+            "color": [
+              "green"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "prompt": "The square coaster was on top of the circular table.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "coaster",
+          "attributes": {
+            "shape": [
+              "square"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "table",
+          "attributes": {
+            "shape": [
+              "circular"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "prompt": "The green plant is on the left of the gray vase.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "plant",
+          "attributes": {
+            "color": [
+              "green"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "vase",
+          "attributes": {
+            "color": [
+              "gray"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "left of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 20,
+    "prompt": "The yellow lemon is on top of the green cutting board.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "lemon",
+          "attributes": {
+            "color": [
+              "yellow"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "cutting board",
+          "attributes": {
+            "color": [
+              "green"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 21,
+    "prompt": "The round plate was on the left of the square bowl.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "plate",
+          "attributes": {
+            "shape": [
+              "round"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "bowl",
+          "attributes": {
+            "shape": [
+              "square"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "left of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 22,
+    "prompt": "The red apple is on top of the green plate.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "apple",
+          "attributes": {
+            "color": [
+              "red"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "plate",
+          "attributes": {
+            "color": [
+              "green"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 23,
+    "prompt": "The striped rug was on top of the blue carpet.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "rug",
+          "attributes": {
+            "texture": [
+              "striped"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "carpet",
+          "attributes": {
+            "color": [
+              "blue"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 24,
+    "prompt": "The fluffy pillow was on top of the hard couch.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "pillow",
+          "attributes": {
+            "texture": [
+              "fluffy"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "couch",
+          "attributes": {
+            "texture": [
+              "hard"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 25,
+    "prompt": "The soft pillow was on top of the hard metal chair.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "pillow",
+          "attributes": {
+            "texture": [
+              "soft"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "chair",
+          "attributes": {
+            "texture": [
+              "hard"
+            ],
+            "material": [
+              "metal"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 26,
+    "prompt": "The green plant was on the left of the brown dresser.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "plant",
+          "attributes": {
+            "color": [
+              "green"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "dresser",
+          "attributes": {
+            "color": [
+              "brown"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "left of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 27,
+    "prompt": "The blue pillow was on top of the rectangular bed.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "pillow",
+          "attributes": {
+            "color": [
+              "blue"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "bed",
+          "attributes": {
+            "shape": [
+              "rectangular"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 28,
+    "prompt": "The soft pillow was on top of the hard bed.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "pillow",
+          "attributes": {
+            "texture": [
+              "soft"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "bed",
+          "attributes": {
+            "texture": [
+              "hard"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 29,
+    "prompt": "The round table is next to the white chair.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "table",
+          "attributes": {
+            "shape": [
+              "round"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "chair",
+          "attributes": {
+            "color": [
+              "white"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 30,
+    "prompt": "The soft pillow was on top of the hard wooden chair.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "pillow",
+          "attributes": {
+            "texture": [
+              "soft"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "chair",
+          "attributes": {
+            "texture": [
+              "hard"
+            ],
+            "material": [
+              "wooden"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 31,
+    "prompt": "The red umbrella was on top of the black umbrella stand.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "umbrella",
+          "attributes": {
+            "color": [
+              "red"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "umbrella stand",
+          "attributes": {
+            "color": [
+              "black"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 32,
+    "prompt": "The oval plate was on the right of the round bowl.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "plate",
+          "attributes": {
+            "shape": [
+              "oval"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "bowl",
+          "attributes": {
+            "shape": [
+              "round"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "right of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 33,
+    "prompt": "The red vase was on top of the white shelf.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "vase",
+          "attributes": {
+            "color": [
+              "red"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "shelf",
+          "attributes": {
+            "color": [
+              "white"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 34,
+    "prompt": "The striped rug is on top of the gray carpet.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "rug",
+          "attributes": {
+            "texture": [
+              "striped"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "carpet",
+          "attributes": {
+            "color": [
+              "gray"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 35,
+    "prompt": "The green plant was on top of the brown nightstand.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "plant",
+          "attributes": {
+            "color": [
+              "green"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "nightstand",
+          "attributes": {
+            "color": [
+              "brown"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 36,
+    "prompt": "The red umbrella was on top of the black coat rack.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "umbrella",
+          "attributes": {
+            "color": [
+              "red"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "coat rack",
+          "attributes": {
+            "color": [
+              "black"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 37,
+    "prompt": "The round clock was on top of the wooden shelf.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "clock",
+          "attributes": {
+            "shape": [
+              "round"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "shelf",
+          "attributes": {
+            "material": [
+              "wooden"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 38,
+    "prompt": "The brown boots were next to the round hat.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "boots",
+          "attributes": {
+            "color": [
+              "brown"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "hat",
+          "attributes": {
+            "shape": [
+              "round"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 39,
+    "prompt": "The soft teddy bear was on top of the round pillow.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "teddy bear",
+          "attributes": {
+            "texture": [
+              "soft"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "pillow",
+          "attributes": {
+            "shape": [
+              "round"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 40,
+    "prompt": "The yellow pencil was next to the white eraser.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "pencil",
+          "attributes": {
+            "color": [
+              "yellow"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "eraser",
+          "attributes": {
+            "color": [
+              "white"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 41,
+    "prompt": "The green plant was next to the white pot.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "plant",
+          "attributes": {
+            "color": [
+              "green"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "pot",
+          "attributes": {
+            "color": [
+              "white"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 42,
+    "prompt": "The green plant was on the right of the window.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "plant",
+          "attributes": {
+            "color": [
+              "green"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "window"
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "right of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 43,
+    "prompt": "The green plant is on top of the white bookshelf.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "plant",
+          "attributes": {
+            "color": [
+              "green"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "bookshelf",
+          "attributes": {
+            "color": [
+              "white"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 44,
+    "prompt": "The rectangular remote was next to the black television.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "remote",
+          "attributes": {
+            "shape": [
+              "rectangular"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "television",
+          "attributes": {
+            "color": [
+              "black"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 45,
+    "prompt": "The black pen was next to the white notebook.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "pen",
+          "attributes": {
+            "color": [
+              "black"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "notebook",
+          "attributes": {
+            "color": [
+              "white"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 46,
+    "prompt": "The square coaster was next to the circular coaster holder.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "coaster",
+          "attributes": {
+            "shape": [
+              "square"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "coaster holder",
+          "attributes": {
+            "shape": [
+              "circular"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 47,
+    "prompt": "The square coaster was next to the circular mug.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "coaster",
+          "attributes": {
+            "shape": [
+              "square"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "mug",
+          "attributes": {
+            "shape": [
+              "circular"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 48,
+    "prompt": "The red apple was on top of the white plate.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "apple",
+          "attributes": {
+            "color": [
+              "red"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "plate",
+          "attributes": {
+            "color": [
+              "white"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 49,
+    "prompt": "The hardcover book was on top of the brown nightstand.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "hardcover book",
+          "attributes": {}
+        },
+        {
+          "id": 2,
+          "name": "nightstand",
+          "attributes": {
+            "color": [
+              "brown"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 50,
+    "prompt": "The green plant was on top of the brown dresser.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "plant",
+          "attributes": {
+            "color": [
+              "green"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "dresser",
+          "attributes": {
+            "color": [
+              "brown"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 51,
+    "prompt": "The striped rug is next to the wooden bookshelf.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "rug",
+          "attributes": {
+            "texture": [
+              "striped"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "bookshelf",
+          "attributes": {
+            "material": [
+              "wooden"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 52,
+    "prompt": "The square coaster was on top of the circular tablecloth.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "coaster",
+          "attributes": {
+            "shape": [
+              "square"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "tablecloth",
+          "attributes": {
+            "shape": [
+              "circular"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 53,
+    "prompt": "The brown shoes were next to the black boots.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "shoes",
+          "attributes": {
+            "color": [
+              "brown"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "boots",
+          "attributes": {
+            "color": [
+              "black"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 54,
+    "prompt": "The rectangular plate was on top of the blue placemat.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "plate",
+          "attributes": {
+            "shape": [
+              "rectangular"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "placemat",
+          "attributes": {
+            "color": [
+              "blue"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 55,
+    "prompt": "The rectangular box was on top of the blue cabinet.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "box",
+          "attributes": {
+            "shape": [
+              "rectangular"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "cabinet",
+          "attributes": {
+            "color": [
+              "blue"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 56,
+    "prompt": "The white pillow was on top of the blue blanket.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "pillow",
+          "attributes": {
+            "color": [
+              "white"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "blanket",
+          "attributes": {
+            "color": [
+              "blue"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 57,
+    "prompt": "The blue pencil was next to the white paper.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "pencil",
+          "attributes": {
+            "color": [
+              "blue"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "paper",
+          "attributes": {
+            "color": [
+              "white"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 58,
+    "prompt": "The black mouse was next to the green mouse pad.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "mouse",
+          "attributes": {
+            "color": [
+              "black"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "mouse pad",
+          "attributes": {
+            "color": [
+              "green"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 59,
+    "prompt": "The black chair is on the right of the wooden table.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "chair",
+          "attributes": {
+            "color": [
+              "black"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "table",
+          "attributes": {
+            "material": [
+              "wooden"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "right of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 60,
+    "prompt": "The white lamp is on the left of the black nightstand.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "lamp",
+          "attributes": {
+            "color": [
+              "white"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "nightstand",
+          "attributes": {
+            "color": [
+              "black"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "left of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 61,
+    "prompt": "The yellow banana was next to the long cucumber.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "banana",
+          "attributes": {
+            "color": [
+              "yellow"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "cucumber",
+          "attributes": {
+            "size": [
+              "long"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 62,
+    "prompt": "The wooden spoon was next to the green bowl.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "spoon",
+          "attributes": {
+            "material": [
+              "wooden"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "bowl",
+          "attributes": {
+            "color": [
+              "green"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 63,
+    "prompt": "The striped pillow is on top of the hard bench.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "pillow",
+          "attributes": {
+            "texture": [
+              "striped"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "bench",
+          "attributes": {
+            "texture": [
+              "hard"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 64,
+    "prompt": "The black phone was next to the white charger.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "phone",
+          "attributes": {
+            "color": [
+              "black"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "charger",
+          "attributes": {
+            "color": [
+              "white"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 65,
+    "prompt": "The round clock was on top of the white nightstand.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "clock",
+          "attributes": {
+            "shape": [
+              "round"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "nightstand",
+          "attributes": {
+            "color": [
+              "white"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 66,
+    "prompt": "The green plant was on top of the round table.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "plant",
+          "attributes": {
+            "color": [
+              "green"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "table",
+          "attributes": {
+            "shape": [
+              "round"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 67,
+    "prompt": "The white towel was next to the brown shower curtain.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "towel",
+          "attributes": {
+            "color": [
+              "white"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "shower curtain",
+          "attributes": {
+            "color": [
+              "brown"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 68,
+    "prompt": "The soft blanket was on top of the hard futon.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "blanket",
+          "attributes": {
+            "texture": [
+              "soft"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "futon",
+          "attributes": {
+            "texture": [
+              "hard"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 69,
+    "prompt": "The green plant was on top of the white dresser.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "plant",
+          "attributes": {
+            "color": [
+              "green"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "dresser",
+          "attributes": {
+            "color": [
+              "white"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 70,
+    "prompt": "The green plant was next to the blue vase.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "plant",
+          "attributes": {
+            "color": [
+              "green"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "vase",
+          "attributes": {
+            "color": [
+              "blue"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 71,
+    "prompt": "The red apple was on top of the yellow bowl.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "apple",
+          "attributes": {
+            "color": [
+              "red"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "bowl",
+          "attributes": {
+            "color": [
+              "yellow"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 72,
+    "prompt": "The striped rug is next to the wooden table.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "rug",
+          "attributes": {
+            "texture": [
+              "striped"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "table",
+          "attributes": {
+            "material": [
+              "wooden"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 73,
+    "prompt": "The rectangular remote was next to the black television stand.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "remote",
+          "attributes": {
+            "shape": [
+              "rectangular"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "television stand",
+          "attributes": {
+            "color": [
+              "black"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 74,
+    "prompt": "The rectangular mirror was next to the blue sink.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "mirror",
+          "attributes": {
+            "shape": [
+              "rectangular"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "sink",
+          "attributes": {
+            "color": [
+              "blue"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 75,
+    "prompt": "The green plant was on top of the wooden stand.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "plant",
+          "attributes": {
+            "color": [
+              "green"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "stand",
+          "attributes": {
+            "material": [
+              "wooden"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 76,
+    "prompt": "The rectangular remote was next to the white television.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "remote",
+          "attributes": {
+            "shape": [
+              "rectangular"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "television",
+          "attributes": {
+            "color": [
+              "white"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 77,
+    "prompt": "The soft blanket was on top of the hard chair.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "blanket",
+          "attributes": {
+            "texture": [
+              "soft"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "chair",
+          "attributes": {
+            "texture": [
+              "hard"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 78,
+    "prompt": "The black shoes were next to the brown boots.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "shoes",
+          "attributes": {
+            "color": [
+              "black"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "boots",
+          "attributes": {
+            "color": [
+              "brown"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 79,
+    "prompt": "The round clock was on top of the blue dresser.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "clock",
+          "attributes": {
+            "shape": [
+              "round"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "dresser",
+          "attributes": {
+            "color": [
+              "blue"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 80,
+    "prompt": "The brown boots were next to the black sandals.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "boots",
+          "attributes": {
+            "color": [
+              "brown"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "sandals",
+          "attributes": {
+            "color": [
+              "black"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 81,
+    "prompt": "The brown shoes were next to the black loafers.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "shoes",
+          "attributes": {
+            "color": [
+              "brown"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "loafers",
+          "attributes": {
+            "color": [
+              "black"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 82,
+    "prompt": "The yellow pencil was on top of the green desk.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "pencil",
+          "attributes": {
+            "color": [
+              "yellow"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "desk",
+          "attributes": {
+            "color": [
+              "green"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 83,
+    "prompt": "The rectangular book was next to the blue notebook.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "book",
+          "attributes": {
+            "shape": [
+              "rectangular"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "notebook",
+          "attributes": {
+            "color": [
+              "blue"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 84,
+    "prompt": "The black mouse was on the left of the red keyboard.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "mouse",
+          "attributes": {
+            "color": [
+              "black"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "keyboard",
+          "attributes": {
+            "color": [
+              "red"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "left of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 85,
+    "prompt": "The green plant was on top of the black nightstand.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "plant",
+          "attributes": {
+            "color": [
+              "green"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "nightstand",
+          "attributes": {
+            "color": [
+              "black"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 86,
+    "prompt": "The green plant was next to the brown vase.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "plant",
+          "attributes": {
+            "color": [
+              "green"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "vase",
+          "attributes": {
+            "color": [
+              "brown"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 87,
+    "prompt": "The silver laptop is on top of the wooden table.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "laptop",
+          "attributes": {
+            "color": [
+              "silver"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "table",
+          "attributes": {
+            "material": [
+              "wooden"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 88,
+    "prompt": "The green plant was on top of the square bookshelf.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "plant",
+          "attributes": {
+            "color": [
+              "green"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "bookshelf",
+          "attributes": {
+            "shape": [
+              "square"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 89,
+    "prompt": "The black lamp was on top of the white nightstand.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "lamp",
+          "attributes": {
+            "color": [
+              "black"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "nightstand",
+          "attributes": {
+            "color": [
+              "white"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 90,
+    "prompt": "The round clock was on top of the wooden nightstand.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "clock",
+          "attributes": {
+            "shape": [
+              "round"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "nightstand",
+          "attributes": {
+            "material": [
+              "wooden"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 91,
+    "prompt": "The rectangular laptop was on top of the wooden desk.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "laptop",
+          "attributes": {
+            "shape": [
+              "rectangular"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "desk",
+          "attributes": {
+            "material": [
+              "wooden"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 92,
+    "prompt": "The red tomato is on top of the green cutting board.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "tomato",
+          "attributes": {
+            "color": [
+              "red"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "cutting board",
+          "attributes": {
+            "color": [
+              "green"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 93,
+    "prompt": "The brown shoes were next to the black sandals.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "shoes",
+          "attributes": {
+            "color": [
+              "brown"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "sandals",
+          "attributes": {
+            "color": [
+              "black"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 94,
+    "prompt": "The white lamp was on top of the black nightstand.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "lamp",
+          "attributes": {
+            "color": [
+              "white"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "nightstand",
+          "attributes": {
+            "color": [
+              "black"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 95,
+    "prompt": "The red vase was on top of the wooden shelf.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "vase",
+          "attributes": {
+            "color": [
+              "red"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "shelf",
+          "attributes": {
+            "material": [
+              "wooden"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 96,
+    "prompt": "The black chair is on the right of the silver desk.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "chair",
+          "attributes": {
+            "color": [
+              "black"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "desk",
+          "attributes": {
+            "color": [
+              "silver"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "right of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 97,
+    "prompt": "The black chair was next to the silver lamp.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "chair",
+          "attributes": {
+            "color": [
+              "black"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "lamp",
+          "attributes": {
+            "color": [
+              "silver"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 98,
+    "prompt": "The black chair was on the left of the brown table.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "chair",
+          "attributes": {
+            "color": [
+              "black"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "table",
+          "attributes": {
+            "color": [
+              "brown"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "left of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 99,
+    "prompt": "The wooden chair was on the right of the red door.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "chair",
+          "attributes": {
+            "material": [
+              "wooden"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "door",
+          "attributes": {
+            "color": [
+              "red"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "right of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 100,
+    "prompt": "The red hat was on the left of the blue backpack.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "hat",
+          "attributes": {
+            "color": [
+              "red"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "backpack",
+          "attributes": {
+            "color": [
+              "blue"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "left of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 101,
+    "prompt": "The brown box was next to the yellow envelope.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "box",
+          "attributes": {
+            "color": [
+              "brown"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "envelope",
+          "attributes": {
+            "color": [
+              "yellow"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 102,
+    "prompt": "The green plant was on top of the wooden bookshelf.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "plant",
+          "attributes": {
+            "color": [
+              "green"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "bookshelf",
+          "attributes": {
+            "material": [
+              "wooden"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 103,
+    "prompt": "The wooden spoon was next to the green cutting board.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "spoon",
+          "attributes": {
+            "material": [
+              "wooden"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "cutting board",
+          "attributes": {
+            "color": [
+              "green"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 104,
+    "prompt": "The smooth glass was on top of the rough wooden table.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "glass",
+          "attributes": {
+            "texture": [
+              "smooth"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "wooden table",
+          "attributes": {
+            "texture": [
+              "rough"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 105,
+    "prompt": "The round clock was on top of the wooden dresser.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "clock",
+          "attributes": {
+            "shape": [
+              "round"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "dresser",
+          "attributes": {
+            "material": [
+              "wooden"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 106,
+    "prompt": "The red pencil was on top of the green notebook.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "pencil",
+          "attributes": {
+            "color": [
+              "red"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "notebook",
+          "attributes": {
+            "color": [
+              "green"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 107,
+    "prompt": "The white lamp was next to the round clock.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "lamp",
+          "attributes": {
+            "color": [
+              "white"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "clock",
+          "attributes": {
+            "shape": [
+              "round"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 108,
+    "prompt": "The black headphones were next to the green laptop.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "headphones",
+          "attributes": {
+            "color": [
+              "black"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "laptop",
+          "attributes": {
+            "color": [
+              "green"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 109,
+    "prompt": "The rectangular remote was on top of the black coffee table.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "remote",
+          "attributes": {
+            "shape": [
+              "rectangular"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "coffee table",
+          "attributes": {
+            "color": [
+              "black"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 110,
+    "prompt": "The blue plate was on top of the white tablecloth.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "plate",
+          "attributes": {
+            "color": [
+              "blue"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "tablecloth",
+          "attributes": {
+            "color": [
+              "white"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 111,
+    "prompt": "The rectangular book was on top of the white shelf.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "book",
+          "attributes": {
+            "shape": [
+              "rectangular"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "shelf",
+          "attributes": {
+            "color": [
+              "white"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 112,
+    "prompt": "The soft pillow is on top of the hard stool.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "pillow",
+          "attributes": {
+            "texture": [
+              "soft"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "stool",
+          "attributes": {
+            "texture": [
+              "hard"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 113,
+    "prompt": "The soft blanket was on top of the hard floor.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "blanket",
+          "attributes": {
+            "texture": [
+              "soft"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "floor",
+          "attributes": {
+            "texture": [
+              "hard"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 114,
+    "prompt": "The red apple is on top of the yellow plate.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "apple",
+          "attributes": {
+            "color": [
+              "red"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "plate",
+          "attributes": {
+            "color": [
+              "yellow"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 115,
+    "prompt": "The yellow pencil was on top of the white paper.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "pencil",
+          "attributes": {
+            "color": [
+              "yellow"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "paper",
+          "attributes": {
+            "color": [
+              "white"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 116,
+    "prompt": "The purple plant was on top of the brown shelf.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "plant",
+          "attributes": {
+            "color": [
+              "purple"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "shelf",
+          "attributes": {
+            "color": [
+              "brown"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 117,
+    "prompt": "The red vase was near the glass shelf.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "vase",
+          "attributes": {
+            "color": [
+              "red"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "shelf",
+          "attributes": {
+            "material": [
+              "glass"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "near",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 118,
+    "prompt": "The green plant was on top of the wooden dresser.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "plant",
+          "attributes": {
+            "color": [
+              "green"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "dresser",
+          "attributes": {
+            "material": [
+              "wooden"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 119,
+    "prompt": "The black coffee mug was on top of the silver coaster.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "coffee mug",
+          "attributes": {
+            "color": [
+              "black"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "coaster",
+          "attributes": {
+            "color": [
+              "silver"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 120,
+    "prompt": "The square painting was next to the round mirror.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "painting",
+          "attributes": {
+            "shape": [
+              "square"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "mirror",
+          "attributes": {
+            "shape": [
+              "round"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 121,
+    "prompt": "The blue pillow was on top of the round bed.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "pillow",
+          "attributes": {
+            "color": [
+              "blue"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "bed",
+          "attributes": {
+            "shape": [
+              "round"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 122,
+    "prompt": "The green plant is next to the brown bookcase.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "plant",
+          "attributes": {
+            "color": [
+              "green"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "bookcase",
+          "attributes": {
+            "color": [
+              "brown"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 123,
+    "prompt": "The red backpack was on top of the green bed.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "backpack",
+          "attributes": {
+            "color": [
+              "red"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "bed",
+          "attributes": {
+            "color": [
+              "green"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 124,
+    "prompt": "The soft pillow was on top of the hard sofa.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "pillow",
+          "attributes": {
+            "texture": [
+              "soft"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "sofa",
+          "attributes": {
+            "texture": [
+              "hard"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 125,
+    "prompt": "The soft blanket was on top of the hard ottoman.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "blanket",
+          "attributes": {
+            "texture": [
+              "soft"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "ottoman",
+          "attributes": {
+            "texture": [
+              "hard"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "on top of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 126,
+    "prompt": "The green plant was on the left of the wooden table.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "plant",
+          "attributes": {
+            "color": [
+              "green"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "table",
+          "attributes": {
+            "material": [
+              "wooden"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "left of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 127,
+    "prompt": "The yellow pencil was on the left of the green notebook.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "pencil",
+          "attributes": {
+            "color": [
+              "yellow"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "notebook",
+          "attributes": {
+            "color": [
+              "green"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "left of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 128,
+    "prompt": "The red apple was next to the green pear.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "apple",
+          "attributes": {
+            "color": [
+              "red"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "pear",
+          "attributes": {
+            "color": [
+              "green"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 129,
+    "prompt": "The fluffy pillow was on the left of the striped blanket.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "pillow",
+          "attributes": {
+            "texture": [
+              "fluffy"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "blanket",
+          "attributes": {
+            "texture": [
+              "striped"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "left of",
+          "obj": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": 130,
+    "prompt": "The rectangular book was next to the blue lamp.",
+    "scene_graph": {
+      "objects": [
+        {
+          "id": 1,
+          "name": "book",
+          "attributes": {
+            "shape": [
+              "rectangular"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "name": "lamp",
+          "attributes": {
+            "color": [
+              "blue"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "subj": 1,
+          "pred": "next to",
+          "obj": 2
+        }
+      ]
+    }
+  }
+]

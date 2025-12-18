@@ -1,0 +1,3 @@
+# Scene Graph Extraction Dependencies
+anthropic>=0.39.0
+tqdm>=4.66.0
